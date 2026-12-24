@@ -31,7 +31,7 @@ But in case of Health-RI Reference Node the anonymisation of the imaging data wi
    | Please go to the [main page](https://eucaim-node.i3m.upv.es/), login button, register through LS-AAI and select the “Data Ingester” role. | N.A. See next step. |
 
 **Step 6.** Request a project on a Reference Node:
-Open a ticket in [https://help.cancerimage.eu](https://help.cancerimage.eu), select the corresponding group (“UPV Reference nodes” or “Health-RI Reference node / XNAT”) and add a request with the title: "Create a new project".
+Open a ticket in [https://help.cancerimage.eu](https://help.cancerimage.eu), select the corresponding group (“UPV Reference node” or “Health-RI Reference node / XNAT”) and add a request with the title: "Create a new project".
 
 For the UPV reference node, please provide:
 - A name for the project
