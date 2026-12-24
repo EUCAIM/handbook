@@ -21,28 +21,40 @@ The workflow for uploading the datasets is presented in [Figure 10](Transfer.md#
 ### 6.2.1. Initial steps
 
 **Steps 1 to 4** are described in the previous chapter [5. Data Preparation process](DataPreparation.md).
-But in case of HealthRI Reference Node the anonymisation of the imaging data will be done by CTP, the upload tool, in step 8.
+But in case of Health-RI Reference Node the anonymisation of the imaging data will be done by CTP, the upload tool, in step 8.
 
 **Step 5.** Request a user account and permissions:
  - First you should register in EUCAIM if you still haven't done, see [the guide](https://drive.google.com/file/d/1EsFYxbzqpyYKggyeKrKKw3FkVecDby8P/view).
  - Then register in the Reference Node where you are going to transfer the data:
-   | UPV   | HealthRI         |
+   | UPV   | Health-RI         |
    | :---- | :--------------- |
-   | Please go to the [main page](https://eucaim-node.i3m.upv.es/), login button, register through LS-AAI and select the “Data Ingester” role. | [Registration of users in HealthRI](https://www.health-ri.nl/en/services/xnat) |
+   | Please go to the [main page](https://eucaim-node.i3m.upv.es/), login button, register through LS-AAI and select the “Data Ingester” role. | N.A. See next step. |
 
-**Step 6.** Provide Data Ingester Account Details:
-Open a ticket in [https://help.cancerimage.eu](https://help.cancerimage.eu), select the corresponding group (“UPV Reference nodes” or “Health-RI Reference node”) and add a request with the title: "Create a new project" and providing a name for the project, the username in EUCAIM who will manage it and an URL of provider organisation if there is any. An answer will be given soon.
+**Step 6.** Request a project on a Reference Node:
+Open a ticket in [https://help.cancerimage.eu](https://help.cancerimage.eu), select the corresponding group (“UPV Reference node” or “Health-RI Reference node / XNAT”) and add a request with the title: "Create a new project".
+
+For the UPV reference node, please provide:
+- A name for the project
+- The username in EUCAIM of the person who will manage the dataset (dataset manager). 
+- An URL of provider organisation if there is any. 
+
+For the Health-RI reference node, please provide: 
+- A name for the project (format: EUCAIM.xxxxxxxx). Please fill in the name after the prefix EUCAIM (maximally 8 characters).​
+- The name, organisation, organisation acronym and e-mail of the person who will manage the dataset (dataset manager).
+- A short project description, the leading institute and whether the project data will be private or public (please make a choice). 
+
+Your ticket will be handled by UPV or the Health-RI servicedesk as soon as possible.
 
 **Step 7.** Download and install the Data Ingestion tool depending on the destination reference node:
-| UPV   | HealthRI         |
+| UPV   | Health-RI         |
 | :---- | :--------------- |
 | The details for downloading and installing the tool are available in [https://bio.tools/qp-insights\_uploader](https://bio.tools/qp-insights_uploader) . In case of trouble, you can request an issue in the helpdesk in the same category as above.  | The data ingestion tool for imaging is the Clinical Trial Processor (CTP). The standalone version can be downloaded here: [https://gitlab.com/radiology/infrastructure/data-curation-tools/ctp-standalone](https://gitlab.com/radiology/infrastructure/data-curation-tools/ctp-standalone). |
 
 **Next steps.** 
 The next steps depends on the reference node used to transfer
-| UPV   | HealthRI         |
+| UPV   | Health-RI         |
 | :---- | :--------------- |
-| [6.2.2. Data Transfer to the UPV reference node using QP-Insights](#622-data-transfer-to-the-upv-reference-node-using-qp-insights) | [6.2.3. Data Transfer to the HealthRI reference node](#623-data-transfer-to-the-healthri-reference-node) |
+| [6.2.2. Data Transfer to the UPV reference node using QP-Insights](#622-data-transfer-to-the-upv-reference-node-using-qp-insights) | [6.2.3. Data Transfer to the Health-RI reference node](#623-data-transfer-to-the-healthri-reference-node) |
 
 Regardless of the reference node used to transfer please don't forget to publish the datasets at the end in the Federated Catalogue: the process is described in the last section [6.3. Publishing datasets in the Federated Catalogue](#63-publishing-datasets-in-the-federated-catalogue).
 
